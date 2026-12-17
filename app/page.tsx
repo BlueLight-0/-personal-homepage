@@ -22,6 +22,15 @@ export default function Home() {
           글 읽기
         </Link>
       </div>
+      <section className="mt-14 rounded-2xl border bg-gray-50 p-6">
+  <h2 className="text-xl font-bold">요즘</h2>
+  <ul className="mt-4 list-disc space-y-2 pl-5 leading-7 text-gray-600">
+    <li>개인 홈페이지를 Next.js로 직접 구현 중</li>
+    <li>Git과 GitHub 사용법 익히는 중</li>
+    <li>AI 에이전트와 RAG 챗봇 프로젝트 기획 중</li>
+  </ul>
+</section>
     </main>
+    
   );
 }
