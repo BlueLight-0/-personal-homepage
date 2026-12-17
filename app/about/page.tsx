@@ -1,29 +1,29 @@
 export default function AboutPage() {
   return (
     <main className="mx-auto max-w-5xl px-4 py-10">
-      <h1 className="text-3xl font-bold">ì†Œê°œ</h1>
+      <h1 className="text-3xl font-bold">¼Ò°³</h1>
       <p className="mt-4 leading-7 text-gray-600">
-        ì•ˆë…•í•˜ì„¸ìš”, ê¹€ì¸ì‹ìž…ë‹ˆë‹¤. AI ì—”ì§€ë‹ˆì–´ë¥¼ ëª©í‘œë¡œ AI ì—ì´ì „íŠ¸ì™€
-        ì±—ë´‡ì„ ê³µë¶€í•˜ê³  ìžˆìŠµë‹ˆë‹¤. ì´ í™ˆíŽ˜ì´ì§€ëŠ” ë””ìžì¸ ì‹œì•ˆë§Œ AI ë„ì›€ì„
-        ë°›ê³ , êµ¬í˜„ì€ ì§ì ‘ í•˜ë©° ë°°ìš°ëŠ” ê³¼ì •ê¹Œì§€ ê¸°ë¡í•˜ëŠ” ê³µê°„ìž…ë‹ˆë‹¤.
+        ¾È³çÇÏ¼¼¿ä, ±èÀÎ½ÄÀÔ´Ï´Ù. AI ¿£Áö´Ï¾î¸¦ ¸ñÇ¥·Î AI ¿¡ÀÌÀüÆ®¿Í
+        Ãªº¿À» °øºÎÇÏ°í ÀÖ½À´Ï´Ù. ÀÌ È¨ÆäÀÌÁö´Â µðÀÚÀÎ ½Ã¾È¸¸ AI µµ¿òÀ»
+        ¹Þ°í, ±¸ÇöÀº Á÷Á¢ ÇÏ¸ç ¹è¿ì´Â °úÁ¤±îÁö ±â·ÏÇÏ´Â °ø°£ÀÔ´Ï´Ù.
       </p>
 
       <section className="mt-10">
-        <h2 className="text-2xl font-bold">ì§€ê¸ˆ ê³µë¶€ ì¤‘</h2>
+        <h2 className="text-2xl font-bold">Áö±Ý °øºÎ Áß</h2>
         <ul className="mt-4 list-disc space-y-2 pl-5 leading-7 text-gray-600">
-          <li>Gitê³¼ GitHub, VS Code ì‚¬ìš©ë²•</li>
-          <li>Next.jsì™€ TypeScriptë¡œ í™ˆíŽ˜ì´ì§€ ë§Œë“¤ê¸°</li>
-          <li>LLM ë„êµ¬ í˜¸ì¶œê³¼ ì—ì´ì „íŠ¸ ì„¤ê³„</li>
-          <li>RAGì™€ ìž„ë² ë”©, ë²¡í„° ê²€ìƒ‰</li>
-          <li>í‰ê°€ì…‹ì„ ë§Œë“¤ì–´ ì •í™•ë„ì™€ ë¹„ìš© ì¸¡ì •í•˜ê¸°</li>
+          <li>Git°ú GitHub, VS Code »ç¿ë¹ý</li>
+          <li>Next.js¿Í TypeScript·Î È¨ÆäÀÌÁö ¸¸µé±â</li>
+          <li>LLM µµ±¸ È£Ãâ°ú ¿¡ÀÌÀüÆ® ¼³°è</li>
+          <li>RAG¿Í ÀÓº£µù, º¤ÅÍ °Ë»ö</li>
+          <li>Æò°¡¼ÂÀ» ¸¸µé¾î Á¤È®µµ¿Í ºñ¿ë ÃøÁ¤ÇÏ±â</li>
         </ul>
       </section>
 
       <section className="mt-10">
-        <h2 className="text-2xl font-bold">ëª©í‘œ</h2>
+        <h2 className="text-2xl font-bold">¸ñÇ¥</h2>
         <p className="mt-4 leading-7 text-gray-600">
-          ì—…ë¬´ë¥¼ ëê¹Œì§€ ì²˜ë¦¬í•˜ëŠ” ì—ì´ì „íŠ¸ì™€, ì¶œì²˜ë¥¼ ì¸ìš©í•˜ë©° ë‹µí•˜ëŠ”
-          ì±—ë´‡ì„ ì§ì ‘ ë§Œë“¤ì–´ í¬íŠ¸í´ë¦¬ì˜¤ë¡œ ë³´ì—¬ì£¼ëŠ” ê²ƒìž…ë‹ˆë‹¤.
+          ¾÷¹«¸¦ ³¡±îÁö Ã³¸®ÇÏ´Â ¿¡ÀÌÀüÆ®¿Í, ÃâÃ³¸¦ ÀÎ¿ëÇÏ¸ç ´äÇÏ´Â
+          Ãªº¿À» ÀÌ¿ëÇÑ È¨ ÆäÀÌÁö.
         </p>
       </section>
     </main>
