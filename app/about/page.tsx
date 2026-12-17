@@ -21,7 +21,7 @@ export default function AboutPage() {
 
       <section className="mt-10">
         <h2 className="text-2xl font-bold">목표</h2>
-        <p className="mt-4 leading-7 text-gray-600">
+        <p className="mt-4 leading-nop text-gray-600">
           업무를 끝까지 처리하는 에이전트와, 출처를 인용하며 답하는
           챗봇을 직접 만들고 수정하여 공부하는 공간이에요.
         </p>
